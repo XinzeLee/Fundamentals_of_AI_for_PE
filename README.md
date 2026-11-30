@@ -5,17 +5,17 @@
 <!-- traffic:start -->
 <p align="center">
   <a href="https://github.com/XinzeLee/Fundamentals_of_AI_for_PE/graphs/traffic">
-    <img src="https://img.shields.io/badge/Total_Views-3,444-2563eb?style=flat-square" alt="Total repository views: 3,444" />
+    <img src="https://img.shields.io/badge/Total_Views-3,530-2563eb?style=flat-square" alt="Total repository views: 3,530" />
   </a>
   <a href="https://github.com/XinzeLee/Fundamentals_of_AI_for_PE/graphs/traffic">
-    <img src="https://img.shields.io/badge/Total_Clones-1,142-7c3aed?style=flat-square" alt="Total repository clones: 1,142" />
+    <img src="https://img.shields.io/badge/Total_Clones-1,172-7c3aed?style=flat-square" alt="Total repository clones: 1,172" />
   </a>
   <a href="https://github.com/XinzeLee/Fundamentals_of_AI_for_PE/graphs/traffic">
-    <img src="https://img.shields.io/badge/Unique_Clones-663-b45309?style=flat-square" alt="Unique repository clones: 663" />
+    <img src="https://img.shields.io/badge/Unique_Clones-686-b45309?style=flat-square" alt="Unique repository clones: 686" />
   </a>
 </p>
 
-<p align="center"><sub>Github traffic (monitoring started on May, 23, 2026) · cumulative tracked totals · Till 2026-11-23 UTC</sub></p>
+<p align="center"><sub>Github traffic (monitoring started on May, 23, 2026) · cumulative tracked totals · Till 2026-11-30 UTC</sub></p>
 <!-- traffic:end -->
 
 ## Support & citation
